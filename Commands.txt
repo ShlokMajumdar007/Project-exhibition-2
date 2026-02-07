@@ -1,0 +1,11 @@
+& "C:\Program Files\Python314\python.exe" --version
+& "C:\Program Files\Python314\python.exe" -m pip --version
+& "C:\Program Files\Python314\python.exe" -m ensurepip --upgrade
+& "C:\Program Files\Python314\python.exe" -m pip install -r requirements.txt
+& "C:\Program Files\Python314\python.exe" train_model.py
+model/vectorizer.pkl
+model/classifier.pkl
+& "C:\Program Files\Python314\python.exe" app.py
+& "C:\Program Files\Python314\python.exe" -m pip install flask
+& "C:\Program Files\Python314\python.exe" script.py
+
